@@ -1,0 +1,17 @@
+Welcome to the GateOpener wiki!
+
+# Roadmap
+## Phase 0 - Initial release
+* open and close gate from webpage
+* ensure power outage doesn't reset gate status
+
+## Phase 1 - Security
+* availability outside local WiFi
+* auth required
+** MFA
+** Biometrics
+
+## Phase 2 - Automations
+* scheduling
+* geo-mapping
+* reporting
