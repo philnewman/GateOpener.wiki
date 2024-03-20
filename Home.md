@@ -1,4 +1,3 @@
-Welcome to the GateOpener wiki!
 
 # Roadmap
 ## Phase 0 - Initial release
