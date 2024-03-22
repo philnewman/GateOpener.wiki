@@ -16,4 +16,4 @@
 * geo-mapping
 * reporting
 
-[Log]
+[[Log|https://github.com/philnewman/GateOpener/wiki/Log]]
