@@ -1,0 +1,1 @@
+![Wiring the pi](https://content.instructables.com/FMI/MQFI/HMMFAEYL/FMIMQFIHMMFAEYL.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=ebc4a1087b56a2a442836f059155dcb6)
